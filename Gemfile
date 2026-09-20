@@ -50,3 +50,5 @@ group :development, :test do
 end
 
 gem 'rack-cors'
+gem 'jwt'
+gem 'bcrypt'
