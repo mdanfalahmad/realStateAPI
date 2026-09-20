@@ -9,4 +9,7 @@ Rails.application.routes.draw do
   # root "posts#index"
   # config/routes.rb
   post '/login', to: 'auth#login'
+  post '/register', to: 'auth#register'
+  get '/find_user', to: 'auth#find_user'
+  post '/reset_password', to: 'auth#reset_password'
 end
